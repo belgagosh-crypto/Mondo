@@ -1,0 +1,8 @@
+{
+  "name": "Remix تطبيق فزعة",
+  "description": "تطبيق لإدارة وحفظ دليل العمال والصنايعية والحرفيين حسب التخصص والمنطقة مع سجل التقييم والتواصل السريع.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

@@ -1,0 +1,111 @@
+<resources>
+    <string name="app_name">تطبيق فزعة</string>
+    <string name="brand_title">فزعة</string>
+    <string name="brand_subtitle">دليلك الموثوق للعمال والصنايعية</string>
+
+    <!-- Navigation -->
+    <string name="nav_directory">الدليل</string>
+    <string name="nav_trades">التخصصات</string>
+    <string name="nav_favorites">المعتمدون</string>
+
+    <!-- Directory & Search -->
+    <string name="search_workers_placeholder">ابحث بالاسم، المهنة، المنطقة أو الرقم...</string>
+    <string name="filter_all">الكل</string>
+    <string name="filter_available_only">المتاحون فقط</string>
+    <string name="add_worker_fab">إضافة صنايعي</string>
+    <string name="empty_directory_title">دليلك جاهز لأول فزعة</string>
+    <string name="empty_directory_subtitle">احفظ أرقام أمهر العمال والصنايعية حسب التخصص والمنطقة للوصول إليهم في أي وقت.</string>
+    <string name="empty_filtered_title">لا توجد نتائج مطابقة</string>
+    <string name="empty_filtered_subtitle">جرّب تغيير كلمة البحث أو اختيار تخصص آخر.</string>
+    <string name="clear_filters">إعادة ضبط البحث</string>
+
+    <!-- Stats -->
+    <string name="stat_total_workers">إجمالي المسجلين</string>
+    <string name="stat_available_now">متاحون الآن</string>
+    <string name="stat_favorites">المعتمدون</string>
+
+    <!-- Status & Labels -->
+    <string name="status_available">متاح</string>
+    <string name="status_busy">مشغول</string>
+    <string name="experience_years_format">%1$d سنوات خبرة</string>
+    <string name="jobs_completed_format">%1$d تعامل</string>
+    <string name="rate_unspecified">بالاتفاق</string>
+
+    <!-- Actions -->
+    <string name="action_call">اتصال</string>
+    <string name="action_whatsapp">مراسلة</string>
+    <string name="action_share">مشاركة</string>
+    <string name="action_edit">تعديل</string>
+    <string name="action_delete">حذف</string>
+    <string name="action_back">رجوع</string>
+    <string name="action_save">حفظ البيانات</string>
+    <string name="action_cancel">إلغاء</string>
+    <string name="action_record_job">+1 تسجيل تعامل</string>
+    <string name="action_toggle_favorite">تبديل المفضلة</string>
+
+    <!-- Worker Detail -->
+    <string name="detail_title">بطاقة الصنايعي</string>
+    <string name="detail_phone_label">رقم التواصل</string>
+    <string name="detail_area_label">المنطقة / الحي</string>
+    <string name="detail_rate_label">الأجرة / التسعيرة</string>
+    <string name="detail_experience_label">الخبرة</string>
+    <string name="detail_rating_label">تقييمك الشخصي</string>
+    <string name="detail_availability_label">حالة التوفر</string>
+    <string name="detail_notes_label">ملاحظات الشغل</string>
+    <string name="detail_no_notes">لا توجد ملاحظات مسجلة حتى الآن.</string>
+    <string name="delete_confirm_title">حذف من الدليل؟</string>
+    <string name="delete_confirm_message">هل أنت متأكد من حذف %1$s من دليل فزعة؟ لا يمكن التراجع عن هذه الخطوة.</string>
+
+    <!-- Add / Edit Form -->
+    <string name="add_worker_title">إضافة عامل أو صنايعي</string>
+    <string name="edit_worker_title">تعديل بيانات الصنايعي</string>
+    <string name="field_name_label">الاسم أو اللقب *</string>
+    <string name="field_name_hint">مثال: أبو محمد الكهربائي</string>
+    <string name="field_trade_label">التخصص / الحرفة *</string>
+    <string name="field_phone_label">رقم الجوال *</string>
+    <string name="field_phone_hint">مثال: 0501234567</string>
+    <string name="field_area_label">المدينة أو الحي</string>
+    <string name="field_area_hint">مثال: حي النرجس - الرياض</string>
+    <string name="field_rate_label">التسعيرة المعتادة</string>
+    <string name="field_rate_hint">مثال: 150 ريال / زيارة أو بالاتفاق</string>
+    <string name="field_experience_label">سنوات الخبرة</string>
+    <string name="field_notes_label">ملاحظات إضافية</string>
+    <string name="field_notes_hint">دقة المواعيد، جودة العمل، توفر الأدوات...</string>
+    <string name="error_name_required">يرجى إدخال اسم العامل أو الصنايعي</string>
+    <string name="error_phone_required">يرجى إدخال رقم الجوال للتواصل</string>
+    <string name="error_fix_required_fields">يرجى إكمال الحقول المطلوبة (الاسم ورقم الجوال)</string>
+    <string name="msg_worker_saved">تم حفظ بيانات %1$s بنجاح</string>
+    <string name="msg_worker_deleted">تم حذف %1$s من الدليل</string>
+    <string name="msg_save_failed">تعذر حفظ البيانات، يرجى المحاولة مرة أخرى</string>
+    <string name="action_save_short">حفظ</string>
+    <string name="action_backup">نسخة احتياطية</string>
+    <string name="action_export_backup">تصدير الدليل</string>
+    <string name="action_import_backup">استعادة من ملف</string>
+    <string name="backup_dialog_title">النسخ الاحتياطي للبيانات</string>
+    <string name="backup_dialog_subtitle">احفظ نسخة من قائمة العمال والصنايعية على جهازك أو استعدها في أي وقت.</string>
+    <string name="msg_backup_exported">تم حفظ النسخة الاحتياطية بنجاح</string>
+    <string name="msg_backup_imported">تم استعادة %1$d عامل/صنايعي بنجاح</string>
+    <string name="msg_backup_error">تعذرت معالجة ملف النسخة الاحتياطية</string>
+    <string name="action_arabic_keyboard">لوحة مفاتيح عربية</string>
+    <string name="keyboard_space">مسافة</string>
+    <string name="keyboard_done">إخفاء</string>
+    <string name="keyboard_backspace">حذف حرف</string>
+
+    <!-- Trades & Favorites -->
+    <string name="trades_screen_title">التخصصات والحرف</string>
+    <string name="trades_screen_subtitle">تصفح العمال حسب نوع الخدمة أو أضف صنايعياً جديداً للتخصص</string>
+    <string name="workers_count_format">%1$d مسجل</string>
+    <string name="favorites_screen_title">الصنايعية المعتمدون</string>
+    <string name="favorites_screen_subtitle">قائمتك الخاصة بأكثر الحرفيين ثقة وتعاملاً</string>
+    <string name="empty_favorites_title">لا يوجد معتمدون بعد</string>
+    <string name="empty_favorites_subtitle">اضغط على أيقونة النجمة في بطاقة أي صنايعي لإضافته إلى قائمة المعتمدين لسرعة الوصول.</string>
+
+    <!-- Content Descriptions -->
+    <string name="cd_hero_banner">صورة أدوات الحرفيين في تطبيق فزعة</string>
+    <string name="cd_empty_toolbox">صندوق أدوات فارغ</string>
+    <string name="cd_trade_icon">أيقونة التخصص</string>
+    <string name="cd_clear_search">مسح البحث</string>
+    <string name="cd_decrease_experience">تقليل سنوات الخبرة</string>
+    <string name="cd_increase_experience">زيادة سنوات الخبرة</string>
+    <string name="cd_rating_star">تقييم %1$d نجوم</string>
+</resources>
